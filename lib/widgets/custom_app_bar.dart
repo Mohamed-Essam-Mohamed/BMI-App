@@ -10,15 +10,19 @@ class CustomAppBar extends StatelessWidget implements PreferredSizeWidget {
       centerTitle: true,
       shadowColor: Color(0xff000000),
       elevation: 10,
-      title: Text(
-        "BMI Calculator",
+      title: _textAppBar("BMI Calculator"),
+      iconTheme: IconThemeData(color: Color(0xffFFFFFF)),
+    );
+  }
+
+  Widget _textAppBar(String data) {
+    return Text(
+      data,
         style: TextStyle(
           fontSize: 20,
           fontWeight: FontWeight.w600,
           color: Color(0xffFFFFFF),
-        ),
       ),
-      iconTheme: IconThemeData(color: Color(0xffFFFFFF)),
     );
   }
 

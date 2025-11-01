@@ -5,8 +5,8 @@ class AgeWeightCustomWidget extends StatelessWidget {
     super.key,
     required this.title,
     required this.value,
-    required this.heroTag1,
-    required this.heroTag2,
+    required this.hero1,
+    required this.hero2,
 
     this.addOnPressed,
     this.removeOnPressed,
@@ -15,8 +15,8 @@ class AgeWeightCustomWidget extends StatelessWidget {
   final int value;
   final void Function()? addOnPressed;
   final void Function()? removeOnPressed;
-  final String heroTag1;
-  final String heroTag2;
+  final String hero1;
+  final String hero2;
 
   @override
   Widget build(BuildContext context) {
@@ -51,7 +51,7 @@ class AgeWeightCustomWidget extends StatelessWidget {
             mainAxisAlignment: MainAxisAlignment.spaceAround,
             children: [
               FloatingActionButton(
-                heroTag: heroTag1,
+                heroTag: hero1,
                 backgroundColor: Color(0xff8B8C9E),
                 elevation: 10,
                 shape: CircleBorder(),
@@ -60,7 +60,7 @@ class AgeWeightCustomWidget extends StatelessWidget {
               ),
 
               FloatingActionButton(
-                heroTag: heroTag2,
+                heroTag: hero2,
                 backgroundColor: Color(0xff8B8C9E),
                 elevation: 10,
                 shape: CircleBorder(),

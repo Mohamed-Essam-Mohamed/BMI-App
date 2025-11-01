@@ -115,8 +115,8 @@ class _HomeScreenState extends State<HomeScreen> {
                 children: [
                   Expanded(
                     child: AgeWeightCustomWidget(
-                      heroTag1: "but1",
-                      heroTag2: "but2",
+                      hero1: "but1",
+                      hero2: "but2",
                       title: "Weight",
                       value: weight,
                       addOnPressed: () {
@@ -135,8 +135,8 @@ class _HomeScreenState extends State<HomeScreen> {
                   ),
                   Expanded(
                     child: AgeWeightCustomWidget(
-                      heroTag1: "but3",
-                      heroTag2: "but4",
+                      hero1: "but3",
+                      hero2: "but4",
                       title: "Age",
                       value: age,
                       addOnPressed: () {
